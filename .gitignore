@@ -1,0 +1,6 @@
+__pycache__/
+data/config.json
+data/state.json
+data/report.json
+*.pyc
+/tmp/
