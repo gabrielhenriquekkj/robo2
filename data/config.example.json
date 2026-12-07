@@ -1,0 +1,5 @@
+{
+  "ROBOZINHO_GROQ_API_KEY": "SUA_CHAVE_AQUI",
+  "ROBOZINHO_LLM_MODEL": "openai/gpt-oss-20b",
+  "ROBOZINHO_LLM_URL": "https://api.groq.com/openai/v1/chat/completions"
+}

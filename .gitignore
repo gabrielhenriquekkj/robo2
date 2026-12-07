@@ -1,6 +1,7 @@
 __pycache__/
+*.pyc
 data/config.json
 data/state.json
 data/report.json
-*.pyc
+*.zip
 /tmp/
